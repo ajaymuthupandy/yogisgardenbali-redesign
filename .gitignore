@@ -9,3 +9,6 @@ assets-original/
 *.log
 .DS_Store
 next-env.d.ts
+
+.vercel
+.env*
