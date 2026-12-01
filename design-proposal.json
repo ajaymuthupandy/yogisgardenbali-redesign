@@ -1,0 +1,18 @@
+{
+  "site": "yogisgardenbali",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#97 Biophilic Design",
+    "supporting": ["#13 Contemporary Editorial"],
+    "layout": ["#64 Full-Bleed Image Design", "#66 One-Page Scrolling"],
+    "interaction": ["#72 Scroll-Triggered Animation", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Philosopher"],
+  "palette": ["#c9b46a", "#173c32", "#f3efe4"],
+  "hero": "cinematic full-bleed original-photo slider with split-line typography and compact slider controls",
+  "sections": ["hero slider", "circular story composition", "interactive experience cards", "retreat editorial switcher", "full-bleed room slider", "cafe carousel", "draggable gallery", "photo-led FAQ accordion", "editorial contact and forest footer"],
+  "motifs": ["original lotus, hamsa and bamboo icons", "soft arches derived from retreat architecture"],
+  "components": ["HeroSlider", "RetreatSwitcher", "RoomSlider", "CafeCarousel", "DraggableGallery", "GalleryLightbox", "FaqAccordion", "FooterHeight"],
+  "header": "sticky ivory, original gold logo left, concise navigation right, GSAP scroll progress",
+  "footer": "compact forest green with gold logo and 16px links"
+}

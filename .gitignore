@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+qa/
+qa-live/
+audit/
+assets-original/
+.env*
+*.log
+.DS_Store
+next-env.d.ts

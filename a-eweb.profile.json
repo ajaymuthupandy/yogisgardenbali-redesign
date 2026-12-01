@@ -1,0 +1,55 @@
+{
+  "site": "yogisgardenbali",
+  "originalUrl": "https://yogisgardenbali.com",
+  "originalDomain": "yogisgardenbali.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Philosopher",
+    "allowed": ["Philosopher"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#c9b46a", "#173c32"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#97 Biophilic Design",
+    "supporting": ["#13 Contemporary Editorial"],
+    "layout": ["#64 Full-Bleed Image Design", "#66 One-Page Scrolling"],
+    "interaction": ["#72 Scroll-Triggered Animation", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "All imagery and the logo come from the original WordPress site.",
+    "Motion remains clipped inside its own section; no pinning or cursor followers.",
+    "Booking uses the original secure GuestPro destination."
+  ]
+}
